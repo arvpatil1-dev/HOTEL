@@ -6,5 +6,5 @@ select
     CATEGORY,
     PRICE,
     PRICE*2/100 as discount,
-    price*12 as lastprice
+    price*3 as totalfees
 from {{ source('raw', 'PRODUCT') }}
